@@ -1,0 +1,112 @@
+/* Reglas generales: reinicio de márgenes y tipografía común. */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Colores y encabezado principal de la página. */
+body {
+    background-color: #f4f7f6;
+    color: #333;
+}
+
+header {
+    background-color: #005f73;
+    color: white;
+    text-align: center;
+    padding: 1.5rem;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.container {
+    max-width: 1000px;
+    margin: 2rem auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    padding: 0 1rem;
+}
+
+/* Tarjetas que agrupan formularios y listados. */
+.card {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.full-width {
+    grid-column: 1 / -1;
+}
+
+/* Formularios, campos y botones de acción. */
+h2 {
+    margin-bottom: 1rem;
+    color: #0a9396;
+    font-size: 1.2rem;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+input, select {
+    padding: 0.8rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+button {
+    background-color: #0a9396;
+    color: white;
+    border: none;
+    padding: 0.8rem;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background-color: #005f73;
+}
+
+.lista-items {
+    list-style: none;
+}
+
+.lista-items li {
+    background: #e9ecef;
+    margin-bottom: 0.5rem;
+    padding: 1rem;
+    border-radius: 4px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.btn-accion {
+    padding: 0.5rem 1rem;
+    font-size: 0.9rem;
+}
+
+.btn-prestar { background-color: #ee9b00; }
+.btn-prestar:hover { background-color: #ca6702; }
+.btn-devolver { background-color: #ae2012; }
+.btn-devolver:hover { background-color: #9b2226; }
+
+/* Colores que distinguen el estado de disponibilidad del libro. */
+.disponible { color: #2a9d8f; font-weight: bold; }
+.prestado { color: #ae2012; font-weight: bold; }
+
+/* Diseño responsivo para celulares */
+@media (max-width: 768px) {
+    .container {
+        grid-template-columns: 1fr;
+    }
+}

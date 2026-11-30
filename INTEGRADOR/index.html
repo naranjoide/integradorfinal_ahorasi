@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biblioteca ProA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Gestión de Biblioteca ProA</h1>
+    </header>
+
+    <main class="container">
+        <!-- Sección para registrar Socios -->
+        <section class="card">
+            <h2>Registrar Nuevo Socio</h2>
+            <form id="form-socio">
+                <input type="text" id="nombre-socio" placeholder="Nombre completo" required>
+                <input type="number" id="dni-socio" placeholder="DNI" required>
+                <button type="submit">Agregar Socio</button>
+            </form>
+        </section>
+
+        <!-- Sección para registrar Libros -->
+        <section class="card">
+            <h2>Registrar Nuevo Libro</h2>
+            <form id="form-libro">
+                <input type="text" id="titulo-libro" placeholder="Título del libro" required>
+                <input type="text" id="autor-libro" placeholder="Autor" required>
+                <button type="submit">Agregar Libro</button>
+            </form>
+        </section>
+
+        <!-- Listado de Libros e Interacción -->
+        <section class="card full-width">
+            <h2>Catálogo de Libros y Préstamos</h2>
+            <div class="controles-prestamo">
+                <select id="select-socios">
+                    <option value="">-- Seleccionar Socio para préstamo --</option>
+                </select>
+            </div>
+            <ul id="lista-libros" class="lista-items"></ul>
+        </section>
+
+        <!-- Listado de Socios -->
+        <section class="card full-width">
+            <h2>Listado de Socios</h2>
+            <ul id="lista-socios" class="lista-items"></ul>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
